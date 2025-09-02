@@ -1,0 +1,7 @@
+[project]
+name = "dummy-app"
+version = "0.1.0"
+description = "Dummy app for demonstration purposes"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["dummy-lib>=0.1.0"]

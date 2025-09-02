@@ -1,0 +1,31 @@
+version = 1
+revision = 2
+requires-python = ">=3.11"
+
+[manifest]
+members = [
+    "dummy-app",
+    "dummy-lib",
+    "spincycle",
+]
+
+[[package]]
+name = "dummy-app"
+version = "0.1.0"
+source = { virtual = "apps/dummy_app" }
+dependencies = [
+    { name = "dummy-lib" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "dummy-lib", editable = "libs/dummy_lib" }]
+
+[[package]]
+name = "dummy-lib"
+version = "0.1.0"
+source = { editable = "libs/dummy_lib" }
+
+[[package]]
+name = "spincycle"
+version = "0.1.0"
+source = { editable = "." }

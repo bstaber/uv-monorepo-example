@@ -1,0 +1,23 @@
+[project]
+name = "spincycle"
+version = "0.1.0"
+description = "A python playground for trying out stuff."
+readme = "README.md"
+authors = [
+    { name = "Brian Staber", email = "brian.staber@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv.workspace]
+members = [
+    "apps/*", 
+    "libs/*",
+]
+
+[tool.uv.sources]
+"dummy-lib" = { workspace = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
