@@ -6,7 +6,7 @@ Using **uv workspaces** gives us a few nice benefits:
 - Local inter-dependencies: apps can depend on local libraries (`dummy-lib`, …) without publishing to PyPI. Dependencies are wired via `[tool.uv.sources]` and resolved automatically.
 - Targeted commands: run or sync in the scope of one member:
   ```bash
-  uv run --package lab python -m lab
+  uv run --package dummy-app python -m entry-point
   uv sync --package dummy-lib
   ```
   or apply tools across the whole repo:
@@ -14,7 +14,7 @@ Using **uv workspaces** gives us a few nice benefits:
   uvx ruff check .
   ```
 - **Common tooling**: formatters, linters, and test runners can be defined once (e.g. ruff, pytest) and applied everywhere.
--** Easy scaling**: add more apps under apps/ or libs under libs/ / packages/ without extra boilerplate.
+- **Easy scaling**: add more apps under apps/ or libs under libs/ / packages/ without extra boilerplate.
 - **Release flexibility**: you can:
     * develop locally with workspace resolution,
     * build wheels/sdists with `uv build --package <name>` for external distribution.
