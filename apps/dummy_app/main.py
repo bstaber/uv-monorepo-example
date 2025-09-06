@@ -1,6 +1,3 @@
-def main():
-    print("Hello from dummy-app!")
+"""Dummy application."""
 
-
-if __name__ == "__main__":
-    main()
+print("Hello from dummy-app!")

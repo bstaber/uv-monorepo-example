@@ -31,7 +31,7 @@ spincycle/
 │   └── dummy_lib/
 │       ├── pyproject.toml
 │       └── src/dummy_lib/__init__.py
-├── pyproject.toml  
+├── pyproject.toml
 └── uv.lock
 ```
 ---
